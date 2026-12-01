@@ -912,6 +912,21 @@ Proof:
 
 Dependencies: B02.
 
+### B03 follow-up — Editable Office document provider qualification
+
+This extends the existing Media and Document Facility, Document Domain Pack and D01/D08 integration; it does not reopen B03 passive extraction or create a parallel office suite. Select a replaceable, versioned editor provider with explicit supported formats and limitations. Admit legacy DOC, DOCX and ODT individually only after real round-trip qualification; do not infer editing support from detection, preview, conversion or application launch. PDF form filling is a separate format-specific qualification.
+
+Deliver:
+
+- open an exact existing Document Object Revision and create a scoped editable session through the owning Provider/Grant/lease contracts;
+- support targeted human and caller-directed AI changes to text, tables, fields and forms, preserving unrelated formatting, headers, footers, embedded images and layout;
+- preserve original bytes; save edits as a derived Revision with explicit source, provider/version, change evidence and export format; never silently replace a legacy format or original document;
+- expose editable-session availability and unsupported capabilities truthfully in D01, with D08 used only for admitted application providers;
+- support local processing and approved provider-backed editing; no automatic upload of private documents, macro execution or external resource loading;
+- report missing/unverified field values and conversion/layout limitations; no fabricated data or inferred acceptance.
+
+Acceptance: a synthetic three-page business-registration questionnaire modeled on a real external form, including merged tables, labels, blank cells, headers/footers and images. Prove exact source hash, targeted edits, unchanged unrelated structures, independent saved-file readback, page rendering without clipping or unintended page drift, and original preservation. Exercise failure/recovery and rejection of unsupported formats or unsafe active content. Private live documents and their values remain outside Git and public proof artifacts. A real authorized questionnaire can be a separate private workload proof. This is an open qualification, not a declaration of existing runtime support.
+
 ## B04 — Images, audio and video
 
 Deliver:
